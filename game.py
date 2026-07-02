@@ -15,4 +15,6 @@ for i in range(1, 4):
     print(f"Round {i}: {result}")
 print(f"Heads: {heads}, Tails: {tails}")
 if heads > tails :
-    print("
+    print("{name} won!")
+else:
+    print("{name} lost")
